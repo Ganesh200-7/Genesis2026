@@ -11,12 +11,11 @@ An AI-powered full-stack TypeScript web application for training institutes and 
 - **Database:** Prisma ORM (SQLite `file:./dev.db` for zero-setup local dev; PostgreSQL ready via `DATABASE_URL`)
 - **AI Integration:** Configurable OpenAI / Gemini JSON mode via Express backend with Zod validation and deterministic fallback mode when `AI_API_KEY` is not set.
 
-```
 ## 🎥 Project Demo Video
 
 Watch the complete demonstration of Genesis2026:
 
-[▶️ Click here to watch the Genesis2026 Project Demo](https://drive.google.com/file/d/1zsPYhFFZaiit_fFStaYPepV_Jh6J4s-t/view)
+[**▶ CLICK ME**](https://drive.google.com/file/d/1zsPYhFFZaiit_fFStaYPepV_Jh6J4s-t/view)
 
 The video demonstrates the platform's features, dashboard, analytics, college discovery, recommendations, CRM, outreach, and AI-powered assistant.
 ```

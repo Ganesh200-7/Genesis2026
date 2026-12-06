@@ -2,11 +2,11 @@
   "name": "campus-intelligence-backend",
   "version": "1.0.0",
   "description": "Campus Partnership Intelligence Agent - Express.js TypeScript Backend",
-  "main": "dist/server.js",
+  "main": "dist/src/server.js",
   "scripts": {
     "dev": "tsx watch src/server.ts",
     "build": "prisma generate && tsc",
-    "start": "node dist/server.js",
+    "start": "node dist/src/server.js",
     "prisma:generate": "prisma generate",
     "prisma:push": "prisma db push",
     "seed": "tsx prisma/seed.ts",

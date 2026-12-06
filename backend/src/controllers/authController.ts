@@ -1,4 +1,4 @@
-import { Request, Response } from "express";
+import { NextFunction, Request, Response } from "express";
 import bcrypt from "bcryptjs";
 import jwt from "jsonwebtoken";
 import { z } from "zod";
@@ -19,7 +19,8 @@ const loginSchema = z.object({
   password: z.string().min(1),
 });
 
-export async function register(req: Request, res: Response) {
+export async function register(req: Request, res: Response, next: NextFunction) {
+  try {
   const parsed = registerSchema.safeParse(req.body);
   if (!parsed.success) {
     res.status(400).json({ detail: parsed.error.issues[0]?.message ?? "Invalid input" });
@@ -58,9 +59,13 @@ export async function register(req: Request, res: Response) {
   );
 
   res.status(201).json({ access_token: accessToken, token_type: "bearer", user });
+  } catch (err) {
+    next(err);
+  }
 }
 
-export async function login(req: Request, res: Response) {
+export async function login(req: Request, res: Response, next: NextFunction) {
+  try {
   const parsed = loginSchema.safeParse(req.body);
   if (!parsed.success) {
     res.status(400).json({ detail: "Valid email and password are required." });
@@ -95,6 +100,9 @@ export async function login(req: Request, res: Response) {
       createdAt: user.createdAt,
     },
   });
+  } catch (err) {
+    next(err);
+  }
 }
 
 export async function getMe(req: AuthRequest, res: Response) {

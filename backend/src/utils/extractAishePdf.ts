@@ -1,7 +1,6 @@
 import fs from "fs";
+import os from "os";
 import path from "path";
-// eslint-disable-next-line @typescript-eslint/no-require-imports
-const pdf = require("pdf-parse");
 
 export interface AisheCollegeRecord {
   aisheId: string;
@@ -16,16 +15,33 @@ export interface AisheCollegeRecord {
 }
 
 const PDF_PATH = path.resolve(__dirname, "../../../College Institution AISHE Code.pdf");
-const CACHE_DIR = path.resolve(__dirname, "../../prisma");
+
+function resolveAisheCachePath(slug: string): string | null {
+  if (slug === "andhra_pradesh") {
+    const apCandidates = [
+      path.resolve(__dirname, "../../prisma/ap_aishe_colleges.json"),
+      path.resolve(__dirname, "../../../prisma/ap_aishe_colleges.json"),
+      path.resolve(process.cwd(), "prisma/ap_aishe_colleges.json"),
+    ];
+    return apCandidates.find((p) => fs.existsSync(p)) ?? null;
+  }
+  const cacheDirs = [
+    path.resolve(__dirname, "../../prisma"),
+    path.resolve(__dirname, "../../../prisma"),
+    path.resolve(process.cwd(), "prisma"),
+  ];
+  for (const dir of cacheDirs) {
+    const candidate = path.join(dir, `aishe_cache_${slug}.json`);
+    if (fs.existsSync(candidate)) return candidate;
+  }
+  return null;
+}
 
 export async function extractStateFromAishePdf(stateName: string): Promise<AisheCollegeRecord[]> {
   const slug = stateName.toLowerCase().replace(/[^a-z0-9]+/g, "_");
-  const cachePath =
-    slug === "andhra_pradesh"
-      ? path.join(CACHE_DIR, "ap_aishe_colleges.json")
-      : path.join(CACHE_DIR, `aishe_cache_${slug}.json`);
+  const cachePath = resolveAisheCachePath(slug);
 
-  if (fs.existsSync(cachePath)) {
+  if (cachePath) {
     const raw = fs.readFileSync(cachePath, "utf-8");
     const parsed = JSON.parse(raw) as AisheCollegeRecord[];
     if (parsed.length > 0) return parsed;
@@ -35,6 +51,9 @@ export async function extractStateFromAishePdf(stateName: string): Promise<Aishe
     throw new Error(`AISHE PDF not found at ${PDF_PATH}`);
   }
 
+  // Lazy-load internal parser to bypass pdf-parse/index.js debug self-test on serverless bundlers
+  // eslint-disable-next-line @typescript-eslint/no-require-imports
+  const pdf = require("pdf-parse/lib/pdf-parse.js");
   const buffer = fs.readFileSync(PDF_PATH);
   const statePages: string[] = [];
 
@@ -127,7 +146,14 @@ export async function extractStateFromAishePdf(stateName: string): Promise<Aishe
     });
   }
 
-  fs.writeFileSync(cachePath, JSON.stringify(records, null, 2), "utf-8");
+  const writeCacheDir = process.env.VERCEL
+    ? os.tmpdir()
+    : path.resolve(__dirname, "../../prisma");
+  const writeCachePath =
+    slug === "andhra_pradesh"
+      ? path.join(writeCacheDir, "ap_aishe_colleges.json")
+      : path.join(writeCacheDir, `aishe_cache_${slug}.json`);
+  fs.writeFileSync(writeCachePath, JSON.stringify(records, null, 2), "utf-8");
   return records;
 }
 

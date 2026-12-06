@@ -1,6 +1,8 @@
 import { z } from "zod";
 import { env } from "../config/env";
 
+let quotaCooldownUntil = 0;
+
 export const llmStatus = {
   callsTotal: 0,
   callsSucceeded: 0,
@@ -18,6 +20,12 @@ export async function generateValidatedJson<T>(
     return null;
   }
 
+  if (Date.now() < quotaCooldownUntil) {
+    llmStatus.quotaLimited = true;
+    llmStatus.lastError = "Gemini API free-tier quota/rate limit reached (HTTP 429).";
+    return null;
+  }
+
   const maxAttempts = 2;
   for (let attempt = 1; attempt <= maxAttempts; attempt++) {
     llmStatus.callsTotal += 1;
@@ -28,7 +36,7 @@ export async function generateValidatedJson<T>(
         const resp = await fetch(url, {
           method: "POST",
           headers: { "Content-Type": "application/json" },
-          signal: AbortSignal.timeout(60000),
+          signal: AbortSignal.timeout(25000),
           body: JSON.stringify({
             contents: [
               {
@@ -48,11 +56,8 @@ export async function generateValidatedJson<T>(
 
         if (resp.status === 429) {
           llmStatus.quotaLimited = true;
+          quotaCooldownUntil = Date.now() + 60_000;
           llmStatus.lastError = "Gemini API free-tier quota/rate limit reached (HTTP 429).";
-          if (attempt < maxAttempts) {
-            await new Promise((r) => setTimeout(r, 1500));
-            continue;
-          }
           return null;
         }
 
@@ -108,11 +113,13 @@ export async function generateValidatedJson<T>(
       }
       llmStatus.callsSucceeded += 1;
       llmStatus.quotaLimited = false;
+      quotaCooldownUntil = 0;
       llmStatus.lastError = null;
       return result.data;
     } catch (err) {
       llmStatus.lastError = (err as Error).message;
-      if (attempt < maxAttempts) {
+      const isTimeout = (err as Error).name === "TimeoutError" || (err as Error).name === "AbortError";
+      if (!isTimeout && attempt < maxAttempts) {
         await new Promise((r) => setTimeout(r, 1000));
         continue;
       }

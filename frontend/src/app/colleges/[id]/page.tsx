@@ -442,9 +442,7 @@ export default function CollegeProfilePage() {
                   <tr>
                     <th className="px-3 py-2">Year</th>
                     <th className="px-3 py-2">Department</th>
-                    <th className="px-3 py-2">Eligible</th>
                     <th className="px-3 py-2">Placed</th>
-                    <th className="px-3 py-2">Rate</th>
                     <th className="px-3 py-2">Avg / High (LPA)</th>
                     <th className="px-3 py-2">Status</th>
                   </tr>
@@ -454,9 +452,7 @@ export default function CollegeProfilePage() {
                     <tr key={m.id}>
                       <td className="px-3 py-2">{m.academicYear}</td>
                       <td className="px-3 py-2 font-medium">{m.departmentName}</td>
-                      <td className="px-3 py-2">{m.eligibleStudents ?? "Not Available"}</td>
                       <td className="px-3 py-2">{m.placedStudents ?? "Not Available"}</td>
-                      <td className="px-3 py-2 font-semibold">{m.placementPercentage !== null ? `${m.placementPercentage}%` : "Not Available"}</td>
                       <td className="px-3 py-2">
                         {m.averagePackageLpa ?? "N/A"} / {m.highestPackageLpa ?? "N/A"}
                       </td>

@@ -18,7 +18,8 @@ Watch the complete demonstration of Genesis2026:
 [**▶ CLICK ME**](https://drive.google.com/file/d/1zsPYhFFZaiit_fFStaYPepV_Jh6J4s-t/view)
 
 The video demonstrates the platform's features, dashboard, analytics, college discovery, recommendations, CRM, outreach, and AI-powered assistant.
-```
+
+
 ## Project Structure
 
 ```

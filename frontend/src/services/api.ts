@@ -1,5 +1,24 @@
-const API_BASE =
-  process.env.NEXT_PUBLIC_API_BASE_URL || "http://localhost:8000/api";
+/**
+ * Resolves an API path to the appropriate backend base URL:
+ * - Server-side (SSR / Route Handlers): uses Vercel's bound `BACKEND_URL` at runtime.
+ * - Browser-side: defaults to same-origin `/api` (routed by Vercel rewrites), or `NEXT_PUBLIC_API_BASE_URL` if set.
+ */
+function resolveApiUrl(path: string): string {
+  const normalizedPath = path.startsWith("/") ? path : `/${path}`;
+
+  if (typeof window === "undefined") {
+    const boundBackendUrl = process.env.BACKEND_URL;
+    if (boundBackendUrl) {
+      return new URL(`/api${normalizedPath}`, boundBackendUrl).toString();
+    }
+    const serverBase =
+      process.env.NEXT_PUBLIC_API_BASE_URL || "http://localhost:8000/api";
+    return `${serverBase.replace(/\/+$/, "")}${normalizedPath}`;
+  }
+
+  const browserBase = process.env.NEXT_PUBLIC_API_BASE_URL || "/api";
+  return `${browserBase.replace(/\/+$/, "")}${normalizedPath}`;
+}
 
 export function getToken(): string | null {
   if (typeof window === "undefined") return null;
@@ -42,7 +61,7 @@ export async function apiFetch<T>(
     headers["Authorization"] = `Bearer ${token}`;
   }
 
-  const res = await fetch(`${API_BASE}${path}`, {
+  const res = await fetch(resolveApiUrl(path), {
     ...options,
     headers,
   });

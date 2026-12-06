@@ -7,10 +7,35 @@ import { seedDatabase } from "../prisma/seed";
 
 export const app = express();
 
+function buildAllowedOrigins(): string[] {
+  const origins = env.CORS_ORIGIN.split(",")
+    .map((s) => s.trim())
+    .filter(Boolean);
+
+  for (const host of [
+    process.env.VERCEL_URL,
+    process.env.VERCEL_BRANCH_URL,
+    process.env.VERCEL_PROJECT_PRODUCTION_URL,
+  ]) {
+    if (host) {
+      origins.push(host.startsWith("http") ? host : `https://${host}`);
+    }
+  }
+
+  return origins;
+}
+
 app.use(helmet());
 app.use(
   cors({
-    origin: env.CORS_ORIGIN.split(",").map((s) => s.trim()),
+    origin(origin, callback) {
+      if (!origin) return callback(null, true);
+      const allowed = buildAllowedOrigins();
+      if (allowed.includes("*") || allowed.includes(origin)) {
+        return callback(null, true);
+      }
+      return callback(null, false);
+    },
     credentials: true,
   })
 );
@@ -36,3 +61,5 @@ if (require.main === module) {
     process.exit(1);
   });
 }
+
+export default app;

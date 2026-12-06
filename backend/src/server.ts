@@ -5,10 +5,11 @@ import cors from "cors";
 import helmet from "helmet";
 import { env } from "./config/env";
 import { prisma } from "./config/prisma";
+import { SQLITE_INIT_SQL } from "./config/sqliteInitSql";
 import apiRouter from "./routes/api";
 import { seedDatabase } from "../prisma/seed";
 
-export const app = express();
+const app = express();
 
 function buildAllowedOrigins(): string[] {
   const origins = env.CORS_ORIGIN.split(",")
@@ -46,20 +47,6 @@ app.use(express.json({ limit: "2mb" }));
 
 let dbInitPromise: Promise<void> | null = null;
 
-function resolveInitSqlPath(): string | null {
-  const candidates = [
-    ...(typeof __dirname !== "undefined"
-      ? [
-          path.resolve(__dirname, "../../prisma/init.sql"),
-          path.resolve(__dirname, "../../../prisma/init.sql"),
-        ]
-      : []),
-    path.resolve(process.cwd(), "prisma/init.sql"),
-    path.resolve(process.cwd(), "backend/prisma/init.sql"),
-  ];
-  return candidates.find((p) => fs.existsSync(p)) ?? null;
-}
-
 async function ensureDatabaseReady(): Promise<void> {
   if (!env.DATABASE_URL.startsWith("file:")) {
     return;
@@ -79,14 +66,9 @@ async function ensureDatabaseReady(): Promise<void> {
       );
 
       if (existingTables.length === 0) {
-        const initSqlPath = resolveInitSqlPath();
-        if (!initSqlPath) {
-          throw new Error("Prisma SQLite init.sql not found for serverless database initialization.");
-        }
-        const sql = fs.readFileSync(initSqlPath, "utf-8").replace(/^\uFEFF/, "");
-        const statements = sql
+        const statements = SQLITE_INIT_SQL
           .split(/;\s*(?:\r?\n|$)/)
-          .map((s) => s.replace(/--.*$/gm, "").trim())
+          .map((s) => s.trim())
           .filter(Boolean);
 
         for (const stmt of statements) {

@@ -1,6 +1,6 @@
 import { describe, it, expect, beforeAll } from "vitest";
 import request from "supertest";
-import { app } from "../src/server";
+import app from "../src/server";
 import { seedDatabase } from "../prisma/seed";
 
 let authToken = "";

@@ -1,0 +1,2211 @@
+{
+  "metrics": [
+    {
+      "collegeMatch": "GPREC",
+      "academicYear": "2024-25",
+      "departmentName": "Overall",
+      "eligibleStudents": null,
+      "placedStudents": 513,
+      "averagePackageLpa": 4.82,
+      "highestPackageLpa": 24,
+      "sourceUrl": "G. Pulla Reddy Engineering College Placement Report.pdf",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "GPREC",
+      "academicYear": "2023-24",
+      "departmentName": "Overall",
+      "eligibleStudents": null,
+      "placedStudents": 444,
+      "averagePackageLpa": 4.63,
+      "highestPackageLpa": 23,
+      "sourceUrl": "G. Pulla Reddy Engineering College Placement Report.pdf",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "GPREC",
+      "academicYear": "2022-23",
+      "departmentName": "Overall",
+      "eligibleStudents": null,
+      "placedStudents": 439,
+      "averagePackageLpa": 4.82,
+      "highestPackageLpa": 48.76,
+      "sourceUrl": "G. Pulla Reddy Engineering College Placement Report.pdf",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "GPCET",
+      "academicYear": "2025-26",
+      "departmentName": "Overall",
+      "eligibleStudents": null,
+      "placedStudents": 405,
+      "averagePackageLpa": null,
+      "highestPackageLpa": null,
+      "sourceUrl": "G. Pullaiah College of Engineering Placement Report.pdf",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "GPCET",
+      "academicYear": "2024-25",
+      "departmentName": "Overall",
+      "eligibleStudents": null,
+      "placedStudents": 173,
+      "averagePackageLpa": null,
+      "highestPackageLpa": null,
+      "sourceUrl": "G. Pullaiah College of Engineering Placement Report.pdf",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "GPCET",
+      "academicYear": "2023-24",
+      "departmentName": "Overall",
+      "eligibleStudents": null,
+      "placedStudents": 316,
+      "averagePackageLpa": null,
+      "highestPackageLpa": null,
+      "sourceUrl": "G. Pullaiah College of Engineering Placement Report.pdf",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "GPCET",
+      "academicYear": "2025-26",
+      "departmentName": "CE",
+      "eligibleStudents": null,
+      "placedStudents": 9,
+      "averagePackageLpa": 8,
+      "highestPackageLpa": 8,
+      "sourceUrl": "G. Pullaiah College of Engineering Placement Report.pdf (50-record sample)",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "GPCET",
+      "academicYear": "2025-26",
+      "departmentName": "CSE",
+      "eligibleStudents": null,
+      "placedStudents": 22,
+      "averagePackageLpa": 7.79,
+      "highestPackageLpa": 8,
+      "sourceUrl": "G. Pullaiah College of Engineering Placement Report.pdf (50-record sample)",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "GPCET",
+      "academicYear": "2025-26",
+      "departmentName": "CSM",
+      "eligibleStudents": null,
+      "placedStudents": 5,
+      "averagePackageLpa": 8,
+      "highestPackageLpa": 8,
+      "sourceUrl": "G. Pullaiah College of Engineering Placement Report.pdf (50-record sample)",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "GPCET",
+      "academicYear": "2025-26",
+      "departmentName": "ECE",
+      "eligibleStudents": null,
+      "placedStudents": 13,
+      "averagePackageLpa": 8,
+      "highestPackageLpa": 8,
+      "sourceUrl": "G. Pullaiah College of Engineering Placement Report.pdf (50-record sample)",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "GPCET",
+      "academicYear": "2025-26",
+      "departmentName": "ME",
+      "eligibleStudents": null,
+      "placedStudents": 1,
+      "averagePackageLpa": 8,
+      "highestPackageLpa": 8,
+      "sourceUrl": "G. Pullaiah College of Engineering Placement Report.pdf (50-record sample)",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "GPCET",
+      "academicYear": "2024-25",
+      "departmentName": "IOT",
+      "eligibleStudents": null,
+      "placedStudents": 6,
+      "averagePackageLpa": 7.72,
+      "highestPackageLpa": 25,
+      "sourceUrl": "G. Pullaiah College of Engineering Placement Report.pdf (50-record sample)",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "GPCET",
+      "academicYear": "2024-25",
+      "departmentName": "CSE",
+      "eligibleStudents": null,
+      "placedStudents": 20,
+      "averagePackageLpa": 4.71,
+      "highestPackageLpa": 11,
+      "sourceUrl": "G. Pullaiah College of Engineering Placement Report.pdf (50-record sample)",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "GPCET",
+      "academicYear": "2024-25",
+      "departmentName": "ECE",
+      "eligibleStudents": null,
+      "placedStudents": 1,
+      "averagePackageLpa": 5.5,
+      "highestPackageLpa": 5.5,
+      "sourceUrl": "G. Pullaiah College of Engineering Placement Report.pdf (50-record sample)",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "GPCET",
+      "academicYear": "2024-25",
+      "departmentName": "CAI",
+      "eligibleStudents": null,
+      "placedStudents": 20,
+      "averagePackageLpa": 4.23,
+      "highestPackageLpa": 4.5,
+      "sourceUrl": "G. Pullaiah College of Engineering Placement Report.pdf (50-record sample)",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "GPCET",
+      "academicYear": "2024-25",
+      "departmentName": "ME",
+      "eligibleStudents": null,
+      "placedStudents": 1,
+      "averagePackageLpa": 4.5,
+      "highestPackageLpa": 4.5,
+      "sourceUrl": "G. Pullaiah College of Engineering Placement Report.pdf (50-record sample)",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "GPCET",
+      "academicYear": "2024-25",
+      "departmentName": "CE",
+      "eligibleStudents": null,
+      "placedStudents": 1,
+      "averagePackageLpa": 4,
+      "highestPackageLpa": 4,
+      "sourceUrl": "G. Pullaiah College of Engineering Placement Report.pdf (50-record sample)",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "GPCET",
+      "academicYear": "2024-25",
+      "departmentName": "EEE",
+      "eligibleStudents": null,
+      "placedStudents": 1,
+      "averagePackageLpa": 4,
+      "highestPackageLpa": 4,
+      "sourceUrl": "G. Pullaiah College of Engineering Placement Report.pdf (50-record sample)",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "GPCET",
+      "academicYear": "2023-24",
+      "departmentName": "CAI",
+      "eligibleStudents": null,
+      "placedStudents": 18,
+      "averagePackageLpa": 5.55,
+      "highestPackageLpa": 14.25,
+      "sourceUrl": "G. Pullaiah College of Engineering Placement Report.pdf (50-record sample)",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "GPCET",
+      "academicYear": "2023-24",
+      "departmentName": "EEE",
+      "eligibleStudents": null,
+      "placedStudents": 3,
+      "averagePackageLpa": 8.17,
+      "highestPackageLpa": 11,
+      "sourceUrl": "G. Pullaiah College of Engineering Placement Report.pdf (50-record sample)",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "GPCET",
+      "academicYear": "2023-24",
+      "departmentName": "CSE",
+      "eligibleStudents": null,
+      "placedStudents": 14,
+      "averagePackageLpa": 6.35,
+      "highestPackageLpa": 10,
+      "sourceUrl": "G. Pullaiah College of Engineering Placement Report.pdf (50-record sample)",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "GPCET",
+      "academicYear": "2023-24",
+      "departmentName": "CSO",
+      "eligibleStudents": null,
+      "placedStudents": 9,
+      "averagePackageLpa": 5.16,
+      "highestPackageLpa": 6.5,
+      "sourceUrl": "G. Pullaiah College of Engineering Placement Report.pdf (50-record sample)",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "GPCET",
+      "academicYear": "2023-24",
+      "departmentName": "MBA",
+      "eligibleStudents": null,
+      "placedStudents": 6,
+      "averagePackageLpa": 6,
+      "highestPackageLpa": 6,
+      "sourceUrl": "G. Pullaiah College of Engineering Placement Report.pdf (50-record sample)",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "DRKVSRIT",
+      "academicYear": "2022-23",
+      "departmentName": "Overall",
+      "eligibleStudents": null,
+      "placedStudents": 116,
+      "averagePackageLpa": 3.18,
+      "highestPackageLpa": 5,
+      "sourceUrl": "Dr. K.V. Subba Reddy Institute of Technology Placement Report.pdf",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "DRKVSRIT",
+      "academicYear": "2025-26",
+      "departmentName": "Overall",
+      "eligibleStudents": null,
+      "placedStudents": 85,
+      "averagePackageLpa": null,
+      "highestPackageLpa": null,
+      "sourceUrl": "Dr. K.V. Subba Reddy Institute of Technology Placement Report.pdf",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "DRKVSRIT",
+      "academicYear": "2022-23",
+      "departmentName": "CSE",
+      "eligibleStudents": null,
+      "placedStudents": 9,
+      "averagePackageLpa": 4.41,
+      "highestPackageLpa": 5,
+      "sourceUrl": "Dr. K.V. Subba Reddy Institute of Technology Placement Report.pdf",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "DRKVSRIT",
+      "academicYear": "2022-23",
+      "departmentName": "EEE",
+      "eligibleStudents": null,
+      "placedStudents": 28,
+      "averagePackageLpa": 3.11,
+      "highestPackageLpa": 5,
+      "sourceUrl": "Dr. K.V. Subba Reddy Institute of Technology Placement Report.pdf",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "DRKVSRIT",
+      "academicYear": "2022-23",
+      "departmentName": "CE",
+      "eligibleStudents": null,
+      "placedStudents": 20,
+      "averagePackageLpa": 3.06,
+      "highestPackageLpa": 4.5,
+      "sourceUrl": "Dr. K.V. Subba Reddy Institute of Technology Placement Report.pdf",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "DRKVSRIT",
+      "academicYear": "2022-23",
+      "departmentName": "ECE",
+      "eligibleStudents": null,
+      "placedStudents": 37,
+      "averagePackageLpa": 3.15,
+      "highestPackageLpa": 4.5,
+      "sourceUrl": "Dr. K.V. Subba Reddy Institute of Technology Placement Report.pdf",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "DRKVSRIT",
+      "academicYear": "2022-23",
+      "departmentName": "ME",
+      "eligibleStudents": null,
+      "placedStudents": 22,
+      "averagePackageLpa": 2.93,
+      "highestPackageLpa": 4.2,
+      "sourceUrl": "Dr. K.V. Subba Reddy Institute of Technology Placement Report.pdf",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "DRKVSRIT",
+      "academicYear": "2025-26",
+      "departmentName": "ECE",
+      "eligibleStudents": null,
+      "placedStudents": 18,
+      "averagePackageLpa": null,
+      "highestPackageLpa": null,
+      "sourceUrl": "Dr. K.V. Subba Reddy Institute of Technology Placement Report.pdf",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "DRKVSRIT",
+      "academicYear": "2025-26",
+      "departmentName": "CSE",
+      "eligibleStudents": null,
+      "placedStudents": 44,
+      "averagePackageLpa": null,
+      "highestPackageLpa": null,
+      "sourceUrl": "Dr. K.V. Subba Reddy Institute of Technology Placement Report.pdf",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "DRKVSRIT",
+      "academicYear": "2025-26",
+      "departmentName": "EEE",
+      "eligibleStudents": null,
+      "placedStudents": 8,
+      "averagePackageLpa": null,
+      "highestPackageLpa": null,
+      "sourceUrl": "Dr. K.V. Subba Reddy Institute of Technology Placement Report.pdf",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "DRKVSRIT",
+      "academicYear": "2025-26",
+      "departmentName": "AIML",
+      "eligibleStudents": null,
+      "placedStudents": 10,
+      "averagePackageLpa": null,
+      "highestPackageLpa": null,
+      "sourceUrl": "Dr. K.V. Subba Reddy Institute of Technology Placement Report.pdf",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "DRKVSRIT",
+      "academicYear": "2025-26",
+      "departmentName": "DATA SCIENCE",
+      "eligibleStudents": null,
+      "placedStudents": 2,
+      "averagePackageLpa": null,
+      "highestPackageLpa": null,
+      "sourceUrl": "Dr. K.V. Subba Reddy Institute of Technology Placement Report.pdf",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "DRKVSRIT",
+      "academicYear": "2025-26",
+      "departmentName": "ME",
+      "eligibleStudents": null,
+      "placedStudents": 3,
+      "averagePackageLpa": null,
+      "highestPackageLpa": null,
+      "sourceUrl": "Dr. K.V. Subba Reddy Institute of Technology Placement Report.pdf",
+      "verificationStatus": "Verified"
+    }
+  ],
+  "recruiters": [
+    {
+      "collegeMatch": "GPREC",
+      "companyName": "Accenture",
+      "academicYear": "2024-25",
+      "rolesOffered": "117 offer(s)",
+      "packageLpa": 4.5,
+      "sourceUrl": "G. Pulla Reddy Engineering College Placement Report.pdf",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "GPREC",
+      "companyName": "CTS",
+      "academicYear": "2024-25",
+      "rolesOffered": "90 offer(s)",
+      "packageLpa": 4.02,
+      "sourceUrl": "G. Pulla Reddy Engineering College Placement Report.pdf",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "GPREC",
+      "companyName": "LTI Mindtree",
+      "academicYear": "2024-25",
+      "rolesOffered": "73 offer(s)",
+      "packageLpa": 4.05,
+      "sourceUrl": "G. Pulla Reddy Engineering College Placement Report.pdf",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "GPREC",
+      "companyName": "Infosys",
+      "academicYear": "2024-25",
+      "rolesOffered": "27 offer(s)",
+      "packageLpa": 3.6,
+      "sourceUrl": "G. Pulla Reddy Engineering College Placement Report.pdf",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "GPREC",
+      "companyName": "Zelis",
+      "academicYear": "2024-25",
+      "rolesOffered": "22 offer(s)",
+      "packageLpa": 5,
+      "sourceUrl": "G. Pulla Reddy Engineering College Placement Report.pdf",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "GPREC",
+      "companyName": "SAVVYNXT Technologies Pvt. Ltd.",
+      "academicYear": "2024-25",
+      "rolesOffered": "20 offer(s)",
+      "packageLpa": 3,
+      "sourceUrl": "G. Pulla Reddy Engineering College Placement Report.pdf",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "GPREC",
+      "companyName": "Cadsys (India) Limited",
+      "academicYear": "2024-25",
+      "rolesOffered": "19 offer(s)",
+      "packageLpa": 3.2,
+      "sourceUrl": "G. Pulla Reddy Engineering College Placement Report.pdf",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "GPREC",
+      "companyName": "EMMVEE Energy Pvt ltd",
+      "academicYear": "2024-25",
+      "rolesOffered": "19 offer(s)",
+      "packageLpa": 2.5,
+      "sourceUrl": "G. Pulla Reddy Engineering College Placement Report.pdf",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "GPREC",
+      "companyName": "TCS",
+      "academicYear": "2024-25",
+      "rolesOffered": "18 offer(s)",
+      "packageLpa": 3.45,
+      "sourceUrl": "G. Pulla Reddy Engineering College Placement Report.pdf",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "GPREC",
+      "companyName": "Om Sai Intex Pvt. Ltd.",
+      "academicYear": "2024-25",
+      "rolesOffered": "18 offer(s)",
+      "packageLpa": 2.5,
+      "sourceUrl": "G. Pulla Reddy Engineering College Placement Report.pdf",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "GPREC",
+      "companyName": "Indo MIM",
+      "academicYear": "2024-25",
+      "rolesOffered": "15 offer(s)",
+      "packageLpa": 2.04,
+      "sourceUrl": "G. Pulla Reddy Engineering College Placement Report.pdf",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "GPREC",
+      "companyName": "Trifecta Projects Pvt Ltd., Bangalore",
+      "academicYear": "2024-25",
+      "rolesOffered": "13 offer(s)",
+      "packageLpa": 2.5,
+      "sourceUrl": "G. Pulla Reddy Engineering College Placement Report.pdf",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "GPREC",
+      "companyName": "United Systems",
+      "academicYear": "2024-25",
+      "rolesOffered": "10 offer(s)",
+      "packageLpa": 3.75,
+      "sourceUrl": "G. Pulla Reddy Engineering College Placement Report.pdf",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "GPREC",
+      "companyName": "Snovasys",
+      "academicYear": "2024-25",
+      "rolesOffered": "8 offer(s)",
+      "packageLpa": 3.6,
+      "sourceUrl": "G. Pulla Reddy Engineering College Placement Report.pdf",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "GPREC",
+      "companyName": "Kaptius",
+      "academicYear": "2024-25",
+      "rolesOffered": "7 offer(s)",
+      "packageLpa": 4,
+      "sourceUrl": "G. Pulla Reddy Engineering College Placement Report.pdf",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "GPREC",
+      "companyName": "Jai Raj Steel",
+      "academicYear": "2024-25",
+      "rolesOffered": "7 offer(s)",
+      "packageLpa": 2.7,
+      "sourceUrl": "G. Pulla Reddy Engineering College Placement Report.pdf",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "GPREC",
+      "companyName": "TEK Systems Global Services",
+      "academicYear": "2024-25",
+      "rolesOffered": "6 offer(s)",
+      "packageLpa": 4.5,
+      "sourceUrl": "G. Pulla Reddy Engineering College Placement Report.pdf",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "GPREC",
+      "companyName": "KN Constructions",
+      "academicYear": "2024-25",
+      "rolesOffered": "6 offer(s)",
+      "packageLpa": 3.5,
+      "sourceUrl": "G. Pulla Reddy Engineering College Placement Report.pdf",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "GPREC",
+      "companyName": "Lloyds Infrastructure & Construction Limited",
+      "academicYear": "2024-25",
+      "rolesOffered": "6 offer(s)",
+      "packageLpa": 3.04,
+      "sourceUrl": "G. Pulla Reddy Engineering College Placement Report.pdf",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "GPREC",
+      "companyName": "Zentree Labs",
+      "academicYear": "2024-25",
+      "rolesOffered": "5 offer(s)",
+      "packageLpa": 4,
+      "sourceUrl": "G. Pulla Reddy Engineering College Placement Report.pdf",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "GPREC",
+      "companyName": "Skyfi Labs (PlaytoLabs)",
+      "academicYear": "2024-25",
+      "rolesOffered": "5 offer(s)",
+      "packageLpa": 3.25,
+      "sourceUrl": "G. Pulla Reddy Engineering College Placement Report.pdf",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "GPREC",
+      "companyName": "Krishnakanth Infra Projects Pvt.Ltd",
+      "academicYear": "2024-25",
+      "rolesOffered": "5 offer(s)",
+      "packageLpa": 3,
+      "sourceUrl": "G. Pulla Reddy Engineering College Placement Report.pdf",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "GPREC",
+      "companyName": "TR Infra",
+      "academicYear": "2024-25",
+      "rolesOffered": "5 offer(s)",
+      "packageLpa": 2.4,
+      "sourceUrl": "G. Pulla Reddy Engineering College Placement Report.pdf",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "GPREC",
+      "companyName": "Deloitte",
+      "academicYear": "2024-25",
+      "rolesOffered": "4 offer(s)",
+      "packageLpa": 4.5,
+      "sourceUrl": "G. Pulla Reddy Engineering College Placement Report.pdf",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "GPREC",
+      "companyName": "Gammastack",
+      "academicYear": "2024-25",
+      "rolesOffered": "4 offer(s)",
+      "packageLpa": 4.15,
+      "sourceUrl": "G. Pulla Reddy Engineering College Placement Report.pdf",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "GPREC",
+      "companyName": "Formonic Technologies Pvt. Ltd.",
+      "academicYear": "2024-25",
+      "rolesOffered": "4 offer(s)",
+      "packageLpa": 3,
+      "sourceUrl": "G. Pulla Reddy Engineering College Placement Report.pdf",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "GPREC",
+      "companyName": "Bekem Infra Projects Pvt Ltd",
+      "academicYear": "2024-25",
+      "rolesOffered": "4 offer(s)",
+      "packageLpa": 1.8,
+      "sourceUrl": "G. Pulla Reddy Engineering College Placement Report.pdf",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "GPREC",
+      "companyName": "Talent bridge coding academy Pvt Ltd",
+      "academicYear": "2024-25",
+      "rolesOffered": "3 offer(s)",
+      "packageLpa": 1.8,
+      "sourceUrl": "G. Pulla Reddy Engineering College Placement Report.pdf",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "GPREC",
+      "companyName": "Efftronics",
+      "academicYear": "2024-25",
+      "rolesOffered": "2 offer(s)",
+      "packageLpa": 5.3,
+      "sourceUrl": "G. Pulla Reddy Engineering College Placement Report.pdf",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "GPREC",
+      "companyName": "Wayvo Technologies",
+      "academicYear": "2024-25",
+      "rolesOffered": "2 offer(s)",
+      "packageLpa": 4,
+      "sourceUrl": "G. Pulla Reddy Engineering College Placement Report.pdf",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "GPREC",
+      "companyName": "BSCPL",
+      "academicYear": "2024-25",
+      "rolesOffered": "2 offer(s)",
+      "packageLpa": 4,
+      "sourceUrl": "G. Pulla Reddy Engineering College Placement Report.pdf",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "GPREC",
+      "companyName": "Kasmo Digital Technologies",
+      "academicYear": "2024-25",
+      "rolesOffered": "2 offer(s)",
+      "packageLpa": 4,
+      "sourceUrl": "G. Pulla Reddy Engineering College Placement Report.pdf",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "GPREC",
+      "companyName": "V3iT Consulting Pvt. Ltd",
+      "academicYear": "2024-25",
+      "rolesOffered": "2 offer(s)",
+      "packageLpa": 3.5,
+      "sourceUrl": "G. Pulla Reddy Engineering College Placement Report.pdf",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "GPREC",
+      "companyName": "Legion Energy Products Private Limited",
+      "academicYear": "2024-25",
+      "rolesOffered": "2 offer(s)",
+      "packageLpa": 3.47,
+      "sourceUrl": "G. Pulla Reddy Engineering College Placement Report.pdf",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "GPREC",
+      "companyName": "HCL Technologies",
+      "academicYear": "2024-25",
+      "rolesOffered": "2 offer(s)",
+      "packageLpa": 3.25,
+      "sourceUrl": "G. Pulla Reddy Engineering College Placement Report.pdf",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "GPREC",
+      "companyName": "SatiQ Concrete Manufacturers Pvt. Ltd.",
+      "academicYear": "2024-25",
+      "rolesOffered": "2 offer(s)",
+      "packageLpa": 3,
+      "sourceUrl": "G. Pulla Reddy Engineering College Placement Report.pdf",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "GPREC",
+      "companyName": "TVS Motor Ltd",
+      "academicYear": "2024-25",
+      "rolesOffered": "2 offer(s)",
+      "packageLpa": 3,
+      "sourceUrl": "G. Pulla Reddy Engineering College Placement Report.pdf",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "GPREC",
+      "companyName": "Moschip Technologies",
+      "academicYear": "2024-25",
+      "rolesOffered": "2 offer(s)",
+      "packageLpa": 3,
+      "sourceUrl": "G. Pulla Reddy Engineering College Placement Report.pdf",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "GPREC",
+      "companyName": "Brahmworks Pvt. Ltd.",
+      "academicYear": "2024-25",
+      "rolesOffered": "2 offer(s)",
+      "packageLpa": 2.64,
+      "sourceUrl": "G. Pulla Reddy Engineering College Placement Report.pdf",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "GPREC",
+      "companyName": "Genpact India Pvt. Ltd.",
+      "academicYear": "2024-25",
+      "rolesOffered": "2 offer(s)",
+      "packageLpa": 2.6,
+      "sourceUrl": "G. Pulla Reddy Engineering College Placement Report.pdf",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "GPREC",
+      "companyName": "Helios Intrix Pvt. Ltd.",
+      "academicYear": "2024-25",
+      "rolesOffered": "2 offer(s)",
+      "packageLpa": 2.5,
+      "sourceUrl": "G. Pulla Reddy Engineering College Placement Report.pdf",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "GPREC",
+      "companyName": "Linear Power Tech",
+      "academicYear": "2024-25",
+      "rolesOffered": "2 offer(s)",
+      "packageLpa": 2.4,
+      "sourceUrl": "G. Pulla Reddy Engineering College Placement Report.pdf",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "GPREC",
+      "companyName": "KIA Motors",
+      "academicYear": "2024-25",
+      "rolesOffered": "2 offer(s)",
+      "packageLpa": 2.28,
+      "sourceUrl": "G. Pulla Reddy Engineering College Placement Report.pdf",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "GPREC",
+      "companyName": "Global Steel Structures Pvt Ltd",
+      "academicYear": "2024-25",
+      "rolesOffered": "2 offer(s)",
+      "packageLpa": 1.8,
+      "sourceUrl": "G. Pulla Reddy Engineering College Placement Report.pdf",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "GPREC",
+      "companyName": "V4info",
+      "academicYear": "2024-25",
+      "rolesOffered": "2 offer(s)",
+      "packageLpa": 1.8,
+      "sourceUrl": "G. Pulla Reddy Engineering College Placement Report.pdf",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "GPREC",
+      "companyName": "Nuclear Power Corporation of India Limited",
+      "academicYear": "2024-25",
+      "rolesOffered": "1 offer(s)",
+      "packageLpa": 24,
+      "sourceUrl": "G. Pulla Reddy Engineering College Placement Report.pdf",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "GPREC",
+      "companyName": "SAP LABS INDIA PVT. LTD",
+      "academicYear": "2024-25",
+      "rolesOffered": "1 offer(s)",
+      "packageLpa": 18,
+      "sourceUrl": "G. Pulla Reddy Engineering College Placement Report.pdf",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "GPREC",
+      "companyName": "Better World Technology Pvt. Ltd (zeta)",
+      "academicYear": "2024-25",
+      "rolesOffered": "1 offer(s)",
+      "packageLpa": 16.83,
+      "sourceUrl": "G. Pulla Reddy Engineering College Placement Report.pdf",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "GPREC",
+      "companyName": "Bharat Electronics Limited (BEL), Bangalore",
+      "academicYear": "2024-25",
+      "rolesOffered": "1 offer(s)",
+      "packageLpa": 10.4,
+      "sourceUrl": "G. Pulla Reddy Engineering College Placement Report.pdf",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "GPREC",
+      "companyName": "RedBus",
+      "academicYear": "2024-25",
+      "rolesOffered": "1 offer(s)",
+      "packageLpa": 10,
+      "sourceUrl": "G. Pulla Reddy Engineering College Placement Report.pdf",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "GPREC",
+      "companyName": "TCS",
+      "academicYear": "2023-24",
+      "rolesOffered": "114 offer(s)",
+      "packageLpa": 3.36,
+      "sourceUrl": "G. Pulla Reddy Engineering College Placement Report.pdf",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "GPREC",
+      "companyName": "Accenture",
+      "academicYear": "2023-24",
+      "rolesOffered": "105 offer(s)",
+      "packageLpa": 4.5,
+      "sourceUrl": "G. Pulla Reddy Engineering College Placement Report.pdf",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "GPREC",
+      "companyName": "Tech Mahindra",
+      "academicYear": "2023-24",
+      "rolesOffered": "51 offer(s)",
+      "packageLpa": 3.25,
+      "sourceUrl": "G. Pulla Reddy Engineering College Placement Report.pdf",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "GPREC",
+      "companyName": "LTI Mindtree",
+      "academicYear": "2023-24",
+      "rolesOffered": "38 offer(s)",
+      "packageLpa": 4.05,
+      "sourceUrl": "G. Pulla Reddy Engineering College Placement Report.pdf",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "GPREC",
+      "companyName": "Zelis",
+      "academicYear": "2023-24",
+      "rolesOffered": "23 offer(s)",
+      "packageLpa": 4.8,
+      "sourceUrl": "G. Pulla Reddy Engineering College Placement Report.pdf",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "GPREC",
+      "companyName": "CTS GenC",
+      "academicYear": "2023-24",
+      "rolesOffered": "20 offer(s)",
+      "packageLpa": 4.02,
+      "sourceUrl": "G. Pulla Reddy Engineering College Placement Report.pdf",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "GPREC",
+      "companyName": "Kodnest",
+      "academicYear": "2023-24",
+      "rolesOffered": "16 offer(s)",
+      "packageLpa": 3,
+      "sourceUrl": "G. Pulla Reddy Engineering College Placement Report.pdf",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "GPREC",
+      "companyName": "ESAF Small Finance Bank",
+      "academicYear": "2023-24",
+      "rolesOffered": "12 offer(s)",
+      "packageLpa": 3.75,
+      "sourceUrl": "G. Pulla Reddy Engineering College Placement Report.pdf",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "GPREC",
+      "companyName": "TAP Academy",
+      "academicYear": "2023-24",
+      "rolesOffered": "12 offer(s)",
+      "packageLpa": 3,
+      "sourceUrl": "G. Pulla Reddy Engineering College Placement Report.pdf",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "GPREC",
+      "companyName": "Playto Labs",
+      "academicYear": "2023-24",
+      "rolesOffered": "11 offer(s)",
+      "packageLpa": 4.5,
+      "sourceUrl": "G. Pulla Reddy Engineering College Placement Report.pdf",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "GPREC",
+      "companyName": "PreciFast Private Limited",
+      "academicYear": "2023-24",
+      "rolesOffered": "11 offer(s)",
+      "packageLpa": 2.4,
+      "sourceUrl": "G. Pulla Reddy Engineering College Placement Report.pdf",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "GPREC",
+      "companyName": "Sri Chakra Polyplast",
+      "academicYear": "2023-24",
+      "rolesOffered": "8 offer(s)",
+      "packageLpa": 2.75,
+      "sourceUrl": "G. Pulla Reddy Engineering College Placement Report.pdf",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "GPREC",
+      "companyName": "Capgemini",
+      "academicYear": "2023-24",
+      "rolesOffered": "7 offer(s)",
+      "packageLpa": 4,
+      "sourceUrl": "G. Pulla Reddy Engineering College Placement Report.pdf",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "GPREC",
+      "companyName": "NCC Limited",
+      "academicYear": "2023-24",
+      "rolesOffered": "7 offer(s)",
+      "packageLpa": 3.19,
+      "sourceUrl": "G. Pulla Reddy Engineering College Placement Report.pdf",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "GPREC",
+      "companyName": "Ramanand Power Solutions",
+      "academicYear": "2023-24",
+      "rolesOffered": "6 offer(s)",
+      "packageLpa": 2.4,
+      "sourceUrl": "G. Pulla Reddy Engineering College Placement Report.pdf",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "GPREC",
+      "companyName": "Snovasys",
+      "academicYear": "2023-24",
+      "rolesOffered": "5 offer(s)",
+      "packageLpa": 2.7,
+      "sourceUrl": "G. Pulla Reddy Engineering College Placement Report.pdf",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "GPREC",
+      "companyName": "Krishnakanth Infra Projects Pvt. Ltd.",
+      "academicYear": "2023-24",
+      "rolesOffered": "5 offer(s)",
+      "packageLpa": 3,
+      "sourceUrl": "G. Pulla Reddy Engineering College Placement Report.pdf",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "GPREC",
+      "companyName": "Deloitte",
+      "academicYear": "2023-24",
+      "rolesOffered": "4 offer(s)",
+      "packageLpa": 4,
+      "sourceUrl": "G. Pulla Reddy Engineering College Placement Report.pdf",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "GPREC",
+      "companyName": "AssetSense",
+      "academicYear": "2023-24",
+      "rolesOffered": "3 offer(s)",
+      "packageLpa": 8,
+      "sourceUrl": "G. Pulla Reddy Engineering College Placement Report.pdf",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "GPREC",
+      "companyName": "Accolite Digital",
+      "academicYear": "2023-24",
+      "rolesOffered": "3 offer(s)",
+      "packageLpa": 6,
+      "sourceUrl": "G. Pulla Reddy Engineering College Placement Report.pdf",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "GPREC",
+      "companyName": "TA Digital",
+      "academicYear": "2023-24",
+      "rolesOffered": "3 offer(s)",
+      "packageLpa": 6,
+      "sourceUrl": "G. Pulla Reddy Engineering College Placement Report.pdf",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "GPREC",
+      "companyName": "MOSCHIP Technologies Pvt Ltd",
+      "academicYear": "2023-24",
+      "rolesOffered": "3 offer(s)",
+      "packageLpa": 3,
+      "sourceUrl": "G. Pulla Reddy Engineering College Placement Report.pdf",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "GPREC",
+      "companyName": "EBO Mart Pvt. Ltd.",
+      "academicYear": "2023-24",
+      "rolesOffered": "3 offer(s)",
+      "packageLpa": 2.83,
+      "sourceUrl": "G. Pulla Reddy Engineering College Placement Report.pdf",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "GPREC",
+      "companyName": "United Systems",
+      "academicYear": "2023-24",
+      "rolesOffered": "3 offer(s)",
+      "packageLpa": 2.8,
+      "sourceUrl": "G. Pulla Reddy Engineering College Placement Report.pdf",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "GPREC",
+      "companyName": "Framsikt Technologies",
+      "academicYear": "2023-24",
+      "rolesOffered": "2 offer(s)",
+      "packageLpa": 9,
+      "sourceUrl": "G. Pulla Reddy Engineering College Placement Report.pdf",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "GPREC",
+      "companyName": "Infosys",
+      "academicYear": "2023-24",
+      "rolesOffered": "2 offer(s)",
+      "packageLpa": 9.5,
+      "sourceUrl": "G. Pulla Reddy Engineering College Placement Report.pdf",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "GPREC",
+      "companyName": "Zoho Corporation",
+      "academicYear": "2023-24",
+      "rolesOffered": "2 offer(s)",
+      "packageLpa": 7,
+      "sourceUrl": "G. Pulla Reddy Engineering College Placement Report.pdf",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "GPREC",
+      "companyName": "Stellantis",
+      "academicYear": "2023-24",
+      "rolesOffered": "2 offer(s)",
+      "packageLpa": 6,
+      "sourceUrl": "G. Pulla Reddy Engineering College Placement Report.pdf",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "GPREC",
+      "companyName": "Hyundai Motors",
+      "academicYear": "2023-24",
+      "rolesOffered": "2 offer(s)",
+      "packageLpa": 5.5,
+      "sourceUrl": "G. Pulla Reddy Engineering College Placement Report.pdf",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "GPREC",
+      "companyName": "BSCPL",
+      "academicYear": "2023-24",
+      "rolesOffered": "2 offer(s)",
+      "packageLpa": 4,
+      "sourceUrl": "G. Pulla Reddy Engineering College Placement Report.pdf",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "GPREC",
+      "companyName": "Unistring Tech Solutions Pvt. Ltd",
+      "academicYear": "2023-24",
+      "rolesOffered": "2 offer(s)",
+      "packageLpa": 4,
+      "sourceUrl": "G. Pulla Reddy Engineering College Placement Report.pdf",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "GPREC",
+      "companyName": "RK Interiors Pvt. Ltd.",
+      "academicYear": "2023-24",
+      "rolesOffered": "2 offer(s)",
+      "packageLpa": 3.65,
+      "sourceUrl": "G. Pulla Reddy Engineering College Placement Report.pdf",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "GPREC",
+      "companyName": "UltraTech Cement",
+      "academicYear": "2023-24",
+      "rolesOffered": "2 offer(s)",
+      "packageLpa": 3.6,
+      "sourceUrl": "G. Pulla Reddy Engineering College Placement Report.pdf",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "GPREC",
+      "companyName": "United Systems",
+      "academicYear": "2023-24",
+      "rolesOffered": "2 offer(s)",
+      "packageLpa": 3.55,
+      "sourceUrl": "G. Pulla Reddy Engineering College Placement Report.pdf",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "GPREC",
+      "companyName": "SMART DV TECHONOLOGIES",
+      "academicYear": "2023-24",
+      "rolesOffered": "2 offer(s)",
+      "packageLpa": 3.3,
+      "sourceUrl": "G. Pulla Reddy Engineering College Placement Report.pdf",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "GPREC",
+      "companyName": "Shadowfax Technologies",
+      "academicYear": "2023-24",
+      "rolesOffered": "2 offer(s)",
+      "packageLpa": 3,
+      "sourceUrl": "G. Pulla Reddy Engineering College Placement Report.pdf",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "GPREC",
+      "companyName": "Design Café (GSE-Commerce pvt.Ltd.)",
+      "academicYear": "2023-24",
+      "rolesOffered": "2 offer(s)",
+      "packageLpa": 3,
+      "sourceUrl": "G. Pulla Reddy Engineering College Placement Report.pdf",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "GPREC",
+      "companyName": "Homzinterio",
+      "academicYear": "2023-24",
+      "rolesOffered": "2 offer(s)",
+      "packageLpa": 3,
+      "sourceUrl": "G. Pulla Reddy Engineering College Placement Report.pdf",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "GPREC",
+      "companyName": "Adroitech",
+      "academicYear": "2023-24",
+      "rolesOffered": "2 offer(s)",
+      "packageLpa": 2.7,
+      "sourceUrl": "G. Pulla Reddy Engineering College Placement Report.pdf",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "GPREC",
+      "companyName": "JaiRaj Steel",
+      "academicYear": "2023-24",
+      "rolesOffered": "2 offer(s)",
+      "packageLpa": 2.7,
+      "sourceUrl": "G. Pulla Reddy Engineering College Placement Report.pdf",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "GPREC",
+      "companyName": "Wayfair Global Technology Private Limited",
+      "academicYear": "2023-24",
+      "rolesOffered": "1 offer(s)",
+      "packageLpa": 23,
+      "sourceUrl": "G. Pulla Reddy Engineering College Placement Report.pdf",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "GPREC",
+      "companyName": "Ciena",
+      "academicYear": "2023-24",
+      "rolesOffered": "1 offer(s)",
+      "packageLpa": 11.95,
+      "sourceUrl": "G. Pulla Reddy Engineering College Placement Report.pdf",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "GPREC",
+      "companyName": "IBM",
+      "academicYear": "2023-24",
+      "rolesOffered": "1 offer(s)",
+      "packageLpa": 11,
+      "sourceUrl": "G. Pulla Reddy Engineering College Placement Report.pdf",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "GPREC",
+      "companyName": "Appyhigh Technologies",
+      "academicYear": "2023-24",
+      "rolesOffered": "1 offer(s)",
+      "packageLpa": 11,
+      "sourceUrl": "G. Pulla Reddy Engineering College Placement Report.pdf",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "GPREC",
+      "companyName": "BARC",
+      "academicYear": "2023-24",
+      "rolesOffered": "1 offer(s)",
+      "packageLpa": 9,
+      "sourceUrl": "G. Pulla Reddy Engineering College Placement Report.pdf",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "GPREC",
+      "companyName": "Xelium Tech solutions",
+      "academicYear": "2023-24",
+      "rolesOffered": "1 offer(s)",
+      "packageLpa": 9,
+      "sourceUrl": "G. Pulla Reddy Engineering College Placement Report.pdf",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "GPREC",
+      "companyName": "Mavenir",
+      "academicYear": "2023-24",
+      "rolesOffered": "1 offer(s)",
+      "packageLpa": 8.75,
+      "sourceUrl": "G. Pulla Reddy Engineering College Placement Report.pdf",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "GPREC",
+      "companyName": "Johnson Controls",
+      "academicYear": "2023-24",
+      "rolesOffered": "1 offer(s)",
+      "packageLpa": 8.5,
+      "sourceUrl": "G. Pulla Reddy Engineering College Placement Report.pdf",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "GPREC",
+      "companyName": "Flipkart",
+      "academicYear": "2023-24",
+      "rolesOffered": "1 offer(s)",
+      "packageLpa": 8.21,
+      "sourceUrl": "G. Pulla Reddy Engineering College Placement Report.pdf",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "GPREC",
+      "companyName": "Zenoti",
+      "academicYear": "2023-24",
+      "rolesOffered": "1 offer(s)",
+      "packageLpa": 8,
+      "sourceUrl": "G. Pulla Reddy Engineering College Placement Report.pdf",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "GPREC",
+      "companyName": "CTS",
+      "academicYear": "2022-23",
+      "rolesOffered": "194 offer(s)",
+      "packageLpa": 4.02,
+      "sourceUrl": "G. Pulla Reddy Engineering College Placement Report.pdf",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "GPREC",
+      "companyName": "Mindtree",
+      "academicYear": "2022-23",
+      "rolesOffered": "105 offer(s)",
+      "packageLpa": 4,
+      "sourceUrl": "G. Pulla Reddy Engineering College Placement Report.pdf",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "GPREC",
+      "companyName": "TCS Digital",
+      "academicYear": "2022-23",
+      "rolesOffered": "81 offer(s)",
+      "packageLpa": 3.36,
+      "sourceUrl": "G. Pulla Reddy Engineering College Placement Report.pdf",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "GPREC",
+      "companyName": "Accenture",
+      "academicYear": "2022-23",
+      "rolesOffered": "34 offer(s)",
+      "packageLpa": 4.5,
+      "sourceUrl": "G. Pulla Reddy Engineering College Placement Report.pdf",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "GPREC",
+      "companyName": "Stellantis",
+      "academicYear": "2022-23",
+      "rolesOffered": "26 offer(s)",
+      "packageLpa": 6,
+      "sourceUrl": "G. Pulla Reddy Engineering College Placement Report.pdf",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "GPREC",
+      "companyName": "Enlight CAD",
+      "academicYear": "2022-23",
+      "rolesOffered": "19 offer(s)",
+      "packageLpa": 2.4,
+      "sourceUrl": "G. Pulla Reddy Engineering College Placement Report.pdf",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "GPREC",
+      "companyName": "ValueLabs",
+      "academicYear": "2022-23",
+      "rolesOffered": "18 offer(s)",
+      "packageLpa": 5,
+      "sourceUrl": "G. Pulla Reddy Engineering College Placement Report.pdf",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "GPREC",
+      "companyName": "FACE",
+      "academicYear": "2022-23",
+      "rolesOffered": "14 offer(s)",
+      "packageLpa": 3.06,
+      "sourceUrl": "G. Pulla Reddy Engineering College Placement Report.pdf",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "GPREC",
+      "companyName": "EPAM",
+      "academicYear": "2022-23",
+      "rolesOffered": "13 offer(s)",
+      "packageLpa": 8,
+      "sourceUrl": "G. Pulla Reddy Engineering College Placement Report.pdf",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "GPREC",
+      "companyName": "Cadsys (India) Limited",
+      "academicYear": "2022-23",
+      "rolesOffered": "9 offer(s)",
+      "packageLpa": 3.3,
+      "sourceUrl": "G. Pulla Reddy Engineering College Placement Report.pdf",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "GPREC",
+      "companyName": "JSW",
+      "academicYear": "2022-23",
+      "rolesOffered": "6 offer(s)",
+      "packageLpa": 6.5,
+      "sourceUrl": "G. Pulla Reddy Engineering College Placement Report.pdf",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "GPREC",
+      "companyName": "Infor",
+      "academicYear": "2022-23",
+      "rolesOffered": "6 offer(s)",
+      "packageLpa": 6.5,
+      "sourceUrl": "G. Pulla Reddy Engineering College Placement Report.pdf",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "GPREC",
+      "companyName": "Hexaware Technologies",
+      "academicYear": "2022-23",
+      "rolesOffered": "6 offer(s)",
+      "packageLpa": 6,
+      "sourceUrl": "G. Pulla Reddy Engineering College Placement Report.pdf",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "GPREC",
+      "companyName": "DBS Tech India",
+      "academicYear": "2022-23",
+      "rolesOffered": "5 offer(s)",
+      "packageLpa": 9.07,
+      "sourceUrl": "G. Pulla Reddy Engineering College Placement Report.pdf",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "GPREC",
+      "companyName": "Sooktha Consulting Pvt Ltd.",
+      "academicYear": "2022-23",
+      "rolesOffered": "5 offer(s)",
+      "packageLpa": 7,
+      "sourceUrl": "G. Pulla Reddy Engineering College Placement Report.pdf",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "GPREC",
+      "companyName": "Virtusa",
+      "academicYear": "2022-23",
+      "rolesOffered": "5 offer(s)",
+      "packageLpa": 6.5,
+      "sourceUrl": "G. Pulla Reddy Engineering College Placement Report.pdf",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "GPREC",
+      "companyName": "BSCPL",
+      "academicYear": "2022-23",
+      "rolesOffered": "5 offer(s)",
+      "packageLpa": 4,
+      "sourceUrl": "G. Pulla Reddy Engineering College Placement Report.pdf",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "GPREC",
+      "companyName": "IBM",
+      "academicYear": "2022-23",
+      "rolesOffered": "5 offer(s)",
+      "packageLpa": 4.5,
+      "sourceUrl": "G. Pulla Reddy Engineering College Placement Report.pdf",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "GPREC",
+      "companyName": "United Systems & Projects Ltd",
+      "academicYear": "2022-23",
+      "rolesOffered": "5 offer(s)",
+      "packageLpa": 2.4,
+      "sourceUrl": "G. Pulla Reddy Engineering College Placement Report.pdf",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "GPREC",
+      "companyName": "APPS Associates",
+      "academicYear": "2022-23",
+      "rolesOffered": "3 offer(s)",
+      "packageLpa": 6,
+      "sourceUrl": "G. Pulla Reddy Engineering College Placement Report.pdf",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "GPREC",
+      "companyName": "United Breweries",
+      "academicYear": "2022-23",
+      "rolesOffered": "3 offer(s)",
+      "packageLpa": 6,
+      "sourceUrl": "G. Pulla Reddy Engineering College Placement Report.pdf",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "GPREC",
+      "companyName": "Riktam Technologies",
+      "academicYear": "2022-23",
+      "rolesOffered": "3 offer(s)",
+      "packageLpa": 5.5,
+      "sourceUrl": "G. Pulla Reddy Engineering College Placement Report.pdf",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "GPREC",
+      "companyName": "NCL Industries",
+      "academicYear": "2022-23",
+      "rolesOffered": "3 offer(s)",
+      "packageLpa": 3,
+      "sourceUrl": "G. Pulla Reddy Engineering College Placement Report.pdf",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "GPREC",
+      "companyName": "Amazon",
+      "academicYear": "2022-23",
+      "rolesOffered": "3 offer(s)",
+      "packageLpa": 2.71,
+      "sourceUrl": "G. Pulla Reddy Engineering College Placement Report.pdf",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "GPREC",
+      "companyName": "Hyundai Motors",
+      "academicYear": "2022-23",
+      "rolesOffered": "2 offer(s)",
+      "packageLpa": 5.51,
+      "sourceUrl": "G. Pulla Reddy Engineering College Placement Report.pdf",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "GPREC",
+      "companyName": "Sailotech",
+      "academicYear": "2022-23",
+      "rolesOffered": "2 offer(s)",
+      "packageLpa": 4.5,
+      "sourceUrl": "G. Pulla Reddy Engineering College Placement Report.pdf",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "GPREC",
+      "companyName": "Medha Servo Drives",
+      "academicYear": "2022-23",
+      "rolesOffered": "2 offer(s)",
+      "packageLpa": 4.48,
+      "sourceUrl": "G. Pulla Reddy Engineering College Placement Report.pdf",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "GPREC",
+      "companyName": "Mahindra & Mahindra",
+      "academicYear": "2022-23",
+      "rolesOffered": "2 offer(s)",
+      "packageLpa": 4.2,
+      "sourceUrl": "G. Pulla Reddy Engineering College Placement Report.pdf",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "GPREC",
+      "companyName": "TechMahindra",
+      "academicYear": "2022-23",
+      "rolesOffered": "2 offer(s)",
+      "packageLpa": 3.25,
+      "sourceUrl": "G. Pulla Reddy Engineering College Placement Report.pdf",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "GPREC",
+      "companyName": "PalTech",
+      "academicYear": "2022-23",
+      "rolesOffered": "2 offer(s)",
+      "packageLpa": 3,
+      "sourceUrl": "G. Pulla Reddy Engineering College Placement Report.pdf",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "GPREC",
+      "companyName": "Deloitte",
+      "academicYear": "2022-23",
+      "rolesOffered": "2 offer(s)",
+      "packageLpa": 3,
+      "sourceUrl": "G. Pulla Reddy Engineering College Placement Report.pdf",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "GPREC",
+      "companyName": "EdVedha",
+      "academicYear": "2022-23",
+      "rolesOffered": "2 offer(s)",
+      "packageLpa": 1.8,
+      "sourceUrl": "G. Pulla Reddy Engineering College Placement Report.pdf",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "GPREC",
+      "companyName": "Flipkart",
+      "academicYear": "2022-23",
+      "rolesOffered": "1 offer(s)",
+      "packageLpa": 32.5,
+      "sourceUrl": "G. Pulla Reddy Engineering College Placement Report.pdf",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "GPREC",
+      "companyName": "Cadence design systems (India) Pvt Ltd",
+      "academicYear": "2022-23",
+      "rolesOffered": "1 offer(s)",
+      "packageLpa": 14,
+      "sourceUrl": "G. Pulla Reddy Engineering College Placement Report.pdf",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "GPREC",
+      "companyName": "LG Soft India Pvt. Ltd.",
+      "academicYear": "2022-23",
+      "rolesOffered": "1 offer(s)",
+      "packageLpa": 10,
+      "sourceUrl": "G. Pulla Reddy Engineering College Placement Report.pdf",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "GPREC",
+      "companyName": "GroupM Media India Pvt Ltd",
+      "academicYear": "2022-23",
+      "rolesOffered": "1 offer(s)",
+      "packageLpa": 9.5,
+      "sourceUrl": "G. Pulla Reddy Engineering College Placement Report.pdf",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "GPREC",
+      "companyName": "Lumen Technologies",
+      "academicYear": "2022-23",
+      "rolesOffered": "1 offer(s)",
+      "packageLpa": 7.42,
+      "sourceUrl": "G. Pulla Reddy Engineering College Placement Report.pdf",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "GPREC",
+      "companyName": "Zemoso Technologies",
+      "academicYear": "2022-23",
+      "rolesOffered": "1 offer(s)",
+      "packageLpa": 6.88,
+      "sourceUrl": "G. Pulla Reddy Engineering College Placement Report.pdf",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "GPREC",
+      "companyName": "Indo Asian, CLP",
+      "academicYear": "2022-23",
+      "rolesOffered": "1 offer(s)",
+      "packageLpa": 6.58,
+      "sourceUrl": "G. Pulla Reddy Engineering College Placement Report.pdf",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "GPREC",
+      "companyName": "Accolite Digital",
+      "academicYear": "2022-23",
+      "rolesOffered": "1 offer(s)",
+      "packageLpa": 6,
+      "sourceUrl": "G. Pulla Reddy Engineering College Placement Report.pdf",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "GPREC",
+      "companyName": "Knowledge Lens",
+      "academicYear": "2022-23",
+      "rolesOffered": "1 offer(s)",
+      "packageLpa": 5.5,
+      "sourceUrl": "G. Pulla Reddy Engineering College Placement Report.pdf",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "GPREC",
+      "companyName": "Knight Fintech",
+      "academicYear": "2022-23",
+      "rolesOffered": "1 offer(s)",
+      "packageLpa": 5.26,
+      "sourceUrl": "G. Pulla Reddy Engineering College Placement Report.pdf",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "GPREC",
+      "companyName": "Celebal Technologies",
+      "academicYear": "2022-23",
+      "rolesOffered": "1 offer(s)",
+      "packageLpa": 5,
+      "sourceUrl": "G. Pulla Reddy Engineering College Placement Report.pdf",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "GPREC",
+      "companyName": "Unison management Services",
+      "academicYear": "2022-23",
+      "rolesOffered": "1 offer(s)",
+      "packageLpa": 4.6,
+      "sourceUrl": "G. Pulla Reddy Engineering College Placement Report.pdf",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "GPREC",
+      "companyName": "Toshiba",
+      "academicYear": "2022-23",
+      "rolesOffered": "1 offer(s)",
+      "packageLpa": 4.53,
+      "sourceUrl": "G. Pulla Reddy Engineering College Placement Report.pdf",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "GPREC",
+      "companyName": "Ensilica India (p) Ltd",
+      "academicYear": "2022-23",
+      "rolesOffered": "1 offer(s)",
+      "packageLpa": 4.2,
+      "sourceUrl": "G. Pulla Reddy Engineering College Placement Report.pdf",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "GPREC",
+      "companyName": "Mitsogo Technologies",
+      "academicYear": "2022-23",
+      "rolesOffered": "1 offer(s)",
+      "packageLpa": 4,
+      "sourceUrl": "G. Pulla Reddy Engineering College Placement Report.pdf",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "GPREC",
+      "companyName": "Capgemini",
+      "academicYear": "2022-23",
+      "rolesOffered": "1 offer(s)",
+      "packageLpa": 4,
+      "sourceUrl": "G. Pulla Reddy Engineering College Placement Report.pdf",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "GPREC",
+      "companyName": "Centra Hub Pvt Limited",
+      "academicYear": "2022-23",
+      "rolesOffered": "1 offer(s)",
+      "packageLpa": 3.76,
+      "sourceUrl": "G. Pulla Reddy Engineering College Placement Report.pdf",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "GPREC",
+      "companyName": "iCloudlogic",
+      "academicYear": "2022-23",
+      "rolesOffered": "1 offer(s)",
+      "packageLpa": 3.6,
+      "sourceUrl": "G. Pulla Reddy Engineering College Placement Report.pdf",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "GPCET",
+      "companyName": "Edu-versity",
+      "academicYear": "2025-26",
+      "rolesOffered": "45 selection(s) in sample",
+      "packageLpa": 8,
+      "sourceUrl": "G. Pullaiah College of Engineering Placement Report.pdf",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "GPCET",
+      "companyName": "Tata Consultancy Services",
+      "academicYear": "2025-26",
+      "rolesOffered": "5 selection(s) in sample",
+      "packageLpa": 7.09,
+      "sourceUrl": "G. Pullaiah College of Engineering Placement Report.pdf",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "GPCET",
+      "companyName": "CATALOG",
+      "academicYear": "2024-25",
+      "rolesOffered": "1 selection(s) in sample",
+      "packageLpa": 25,
+      "sourceUrl": "G. Pullaiah College of Engineering Placement Report.pdf",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "GPCET",
+      "companyName": "Omneky",
+      "academicYear": "2024-25",
+      "rolesOffered": "1 selection(s) in sample",
+      "packageLpa": 11,
+      "sourceUrl": "G. Pullaiah College of Engineering Placement Report.pdf",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "GPCET",
+      "companyName": "Dealer Socket",
+      "academicYear": "2024-25",
+      "rolesOffered": "1 selection(s) in sample",
+      "packageLpa": 7.2,
+      "sourceUrl": "G. Pullaiah College of Engineering Placement Report.pdf",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "GPCET",
+      "companyName": "TCS",
+      "academicYear": "2024-25",
+      "rolesOffered": "1 selection(s) in sample",
+      "packageLpa": 7,
+      "sourceUrl": "G. Pullaiah College of Engineering Placement Report.pdf",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "GPCET",
+      "companyName": "PRS Semicon Technologies, Chennai",
+      "academicYear": "2024-25",
+      "rolesOffered": "1 selection(s) in sample",
+      "packageLpa": 5.5,
+      "sourceUrl": "G. Pullaiah College of Engineering Placement Report.pdf",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "GPCET",
+      "companyName": "PALTECH",
+      "academicYear": "2024-25",
+      "rolesOffered": "3 selection(s) in sample",
+      "packageLpa": 4.5,
+      "sourceUrl": "G. Pullaiah College of Engineering Placement Report.pdf",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "GPCET",
+      "companyName": "Reliance Industries Limited",
+      "academicYear": "2024-25",
+      "rolesOffered": "1 selection(s) in sample",
+      "packageLpa": 4.5,
+      "sourceUrl": "G. Pullaiah College of Engineering Placement Report.pdf",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "GPCET",
+      "companyName": "PalTech Consulting Private Limited",
+      "academicYear": "2024-25",
+      "rolesOffered": "2 selection(s) in sample",
+      "packageLpa": 4.5,
+      "sourceUrl": "G. Pullaiah College of Engineering Placement Report.pdf",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "GPCET",
+      "companyName": "CTS",
+      "academicYear": "2024-25",
+      "rolesOffered": "23 selection(s) in sample",
+      "packageLpa": 4.2,
+      "sourceUrl": "G. Pullaiah College of Engineering Placement Report.pdf",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "GPCET",
+      "companyName": "Cognizant",
+      "academicYear": "2024-25",
+      "rolesOffered": "13 selection(s) in sample",
+      "packageLpa": 4,
+      "sourceUrl": "G. Pullaiah College of Engineering Placement Report.pdf",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "GPCET",
+      "companyName": "Magnaquest",
+      "academicYear": "2024-25",
+      "rolesOffered": "2 selection(s) in sample",
+      "packageLpa": 4,
+      "sourceUrl": "G. Pullaiah College of Engineering Placement Report.pdf",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "GPCET",
+      "companyName": "MOVATE",
+      "academicYear": "2024-25",
+      "rolesOffered": "1 selection(s) in sample",
+      "packageLpa": 4,
+      "sourceUrl": "G. Pullaiah College of Engineering Placement Report.pdf",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "GPCET",
+      "companyName": "Prolifics",
+      "academicYear": "2023-24",
+      "rolesOffered": "6 selection(s) in sample",
+      "packageLpa": 14.25,
+      "sourceUrl": "G. Pullaiah College of Engineering Placement Report.pdf",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "GPCET",
+      "companyName": "Mahindra & Mahindra",
+      "academicYear": "2023-24",
+      "rolesOffered": "1 selection(s) in sample",
+      "packageLpa": 11,
+      "sourceUrl": "G. Pullaiah College of Engineering Placement Report.pdf",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "GPCET",
+      "companyName": "Spring Works",
+      "academicYear": "2023-24",
+      "rolesOffered": "2 selection(s) in sample",
+      "packageLpa": 10,
+      "sourceUrl": "G. Pullaiah College of Engineering Placement Report.pdf",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "GPCET",
+      "companyName": "Skill Soft",
+      "academicYear": "2023-24",
+      "rolesOffered": "1 selection(s) in sample",
+      "packageLpa": 10,
+      "sourceUrl": "G. Pullaiah College of Engineering Placement Report.pdf",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "GPCET",
+      "companyName": "Reliance Pvt.Ltd",
+      "academicYear": "2023-24",
+      "rolesOffered": "1 selection(s) in sample",
+      "packageLpa": 8,
+      "sourceUrl": "G. Pullaiah College of Engineering Placement Report.pdf",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "GPCET",
+      "companyName": "Accenture",
+      "academicYear": "2023-24",
+      "rolesOffered": "20 selection(s) in sample",
+      "packageLpa": 6.5,
+      "sourceUrl": "G. Pullaiah College of Engineering Placement Report.pdf",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "GPCET",
+      "companyName": "Ta Digital",
+      "academicYear": "2023-24",
+      "rolesOffered": "7 selection(s) in sample",
+      "packageLpa": 6,
+      "sourceUrl": "G. Pullaiah College of Engineering Placement Report.pdf",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "GPCET",
+      "companyName": "Homefirst Finance Company",
+      "academicYear": "2023-24",
+      "rolesOffered": "6 selection(s) in sample",
+      "packageLpa": 6,
+      "sourceUrl": "G. Pullaiah College of Engineering Placement Report.pdf",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "GPCET",
+      "companyName": "Deloitte",
+      "academicYear": "2023-24",
+      "rolesOffered": "2 selection(s) in sample",
+      "packageLpa": 5.5,
+      "sourceUrl": "G. Pullaiah College of Engineering Placement Report.pdf",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "GPCET",
+      "companyName": "Rinex Technologies Pvt. Ltd",
+      "academicYear": "2023-24",
+      "rolesOffered": "1 selection(s) in sample",
+      "packageLpa": 5.5,
+      "sourceUrl": "G. Pullaiah College of Engineering Placement Report.pdf",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "GPCET",
+      "companyName": "Tech Mahindra",
+      "academicYear": "2023-24",
+      "rolesOffered": "2 selection(s) in sample",
+      "packageLpa": 5.5,
+      "sourceUrl": "G. Pullaiah College of Engineering Placement Report.pdf",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "GPCET",
+      "companyName": "Wind Moller & Holscher India",
+      "academicYear": "2023-24",
+      "rolesOffered": "1 selection(s) in sample",
+      "packageLpa": 5.5,
+      "sourceUrl": "G. Pullaiah College of Engineering Placement Report.pdf",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "DRKVSRIT",
+      "companyName": "TCS",
+      "academicYear": "2022-23",
+      "rolesOffered": "2 offer(s)",
+      "packageLpa": 4,
+      "sourceUrl": "Dr. K.V. Subba Reddy Institute of Technology Placement Report.pdf",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "DRKVSRIT",
+      "companyName": "Tvarana",
+      "academicYear": "2022-23",
+      "rolesOffered": "1 offer(s)",
+      "packageLpa": 4,
+      "sourceUrl": "Dr. K.V. Subba Reddy Institute of Technology Placement Report.pdf",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "DRKVSRIT",
+      "companyName": "Hyundai Mobis",
+      "academicYear": "2022-23",
+      "rolesOffered": "48 offer(s)",
+      "packageLpa": 2.8,
+      "sourceUrl": "Dr. K.V. Subba Reddy Institute of Technology Placement Report.pdf",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "DRKVSRIT",
+      "companyName": "Q Spiders",
+      "academicYear": "2022-23",
+      "rolesOffered": "8 offer(s)",
+      "packageLpa": 4.2,
+      "sourceUrl": "Dr. K.V. Subba Reddy Institute of Technology Placement Report.pdf",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "DRKVSRIT",
+      "companyName": "Palle Technologies",
+      "academicYear": "2022-23",
+      "rolesOffered": "8 offer(s)",
+      "packageLpa": 4.5,
+      "sourceUrl": "Dr. K.V. Subba Reddy Institute of Technology Placement Report.pdf",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "DRKVSRIT",
+      "companyName": "Allsec Technologies",
+      "academicYear": "2022-23",
+      "rolesOffered": "46 offer(s)",
+      "packageLpa": 3,
+      "sourceUrl": "Dr. K.V. Subba Reddy Institute of Technology Placement Report.pdf",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "DRKVSRIT",
+      "companyName": "Kodenest",
+      "academicYear": "2022-23",
+      "rolesOffered": "3 offer(s)",
+      "packageLpa": 5,
+      "sourceUrl": "Dr. K.V. Subba Reddy Institute of Technology Placement Report.pdf",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "DRKVSRIT",
+      "companyName": "TAP Academy",
+      "academicYear": "2025-26",
+      "rolesOffered": "18 offer(s)",
+      "packageLpa": null,
+      "sourceUrl": "Dr. K.V. Subba Reddy Institute of Technology Placement Report.pdf",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "DRKVSRIT",
+      "companyName": "Pentagon",
+      "academicYear": "2025-26",
+      "rolesOffered": "7 offer(s)",
+      "packageLpa": null,
+      "sourceUrl": "Dr. K.V. Subba Reddy Institute of Technology Placement Report.pdf",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "DRKVSRIT",
+      "companyName": "Skill Duniya",
+      "academicYear": "2025-26",
+      "rolesOffered": "1 offer(s)",
+      "packageLpa": null,
+      "sourceUrl": "Dr. K.V. Subba Reddy Institute of Technology Placement Report.pdf",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "DRKVSRIT",
+      "companyName": "Hackveda",
+      "academicYear": "2025-26",
+      "rolesOffered": "1 offer(s)",
+      "packageLpa": null,
+      "sourceUrl": "Dr. K.V. Subba Reddy Institute of Technology Placement Report.pdf",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "DRKVSRIT",
+      "companyName": "Tap Academy, Pentagon",
+      "academicYear": "2025-26",
+      "rolesOffered": "1 offer(s)",
+      "packageLpa": null,
+      "sourceUrl": "Dr. K.V. Subba Reddy Institute of Technology Placement Report.pdf",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "DRKVSRIT",
+      "companyName": "Thopstech",
+      "academicYear": "2025-26",
+      "rolesOffered": "6 offer(s)",
+      "packageLpa": null,
+      "sourceUrl": "Dr. K.V. Subba Reddy Institute of Technology Placement Report.pdf",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "DRKVSRIT",
+      "companyName": "Pentagon & Thopstech",
+      "academicYear": "2025-26",
+      "rolesOffered": "1 offer(s)",
+      "packageLpa": null,
+      "sourceUrl": "Dr. K.V. Subba Reddy Institute of Technology Placement Report.pdf",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "DRKVSRIT",
+      "companyName": "Schneider",
+      "academicYear": "2025-26",
+      "rolesOffered": "29 offer(s)",
+      "packageLpa": null,
+      "sourceUrl": "Dr. K.V. Subba Reddy Institute of Technology Placement Report.pdf",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "DRKVSRIT",
+      "companyName": "10000 Coders",
+      "academicYear": "2025-26",
+      "rolesOffered": "2 offer(s)",
+      "packageLpa": null,
+      "sourceUrl": "Dr. K.V. Subba Reddy Institute of Technology Placement Report.pdf",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "DRKVSRIT",
+      "companyName": "Skill Duniya, Edunet, Hackveda",
+      "academicYear": "2025-26",
+      "rolesOffered": "1 offer(s)",
+      "packageLpa": null,
+      "sourceUrl": "Dr. K.V. Subba Reddy Institute of Technology Placement Report.pdf",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "DRKVSRIT",
+      "companyName": "10000 CODERS",
+      "academicYear": "2025-26",
+      "rolesOffered": "1 offer(s)",
+      "packageLpa": null,
+      "sourceUrl": "Dr. K.V. Subba Reddy Institute of Technology Placement Report.pdf",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "DRKVSRIT",
+      "companyName": "Skill Dunia",
+      "academicYear": "2025-26",
+      "rolesOffered": "5 offer(s)",
+      "packageLpa": null,
+      "sourceUrl": "Dr. K.V. Subba Reddy Institute of Technology Placement Report.pdf",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "DRKVSRIT",
+      "companyName": "Skilldunia",
+      "academicYear": "2025-26",
+      "rolesOffered": "3 offer(s)",
+      "packageLpa": null,
+      "sourceUrl": "Dr. K.V. Subba Reddy Institute of Technology Placement Report.pdf",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "DRKVSRIT",
+      "companyName": "Skilldunia, Edunet, Hackveda",
+      "academicYear": "2025-26",
+      "rolesOffered": "1 offer(s)",
+      "packageLpa": null,
+      "sourceUrl": "Dr. K.V. Subba Reddy Institute of Technology Placement Report.pdf",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "DRKVSRIT",
+      "companyName": "Cognifyz",
+      "academicYear": "2025-26",
+      "rolesOffered": "3 offer(s)",
+      "packageLpa": null,
+      "sourceUrl": "Dr. K.V. Subba Reddy Institute of Technology Placement Report.pdf",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "DRKVSRIT",
+      "companyName": "Skillduniya",
+      "academicYear": "2025-26",
+      "rolesOffered": "1 offer(s)",
+      "packageLpa": null,
+      "sourceUrl": "Dr. K.V. Subba Reddy Institute of Technology Placement Report.pdf",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "DRKVSRIT",
+      "companyName": "Vstand4u",
+      "academicYear": "2025-26",
+      "rolesOffered": "3 offer(s)",
+      "packageLpa": null,
+      "sourceUrl": "Dr. K.V. Subba Reddy Institute of Technology Placement Report.pdf",
+      "verificationStatus": "Verified"
+    },
+    {
+      "collegeMatch": "DRKVSRIT",
+      "companyName": "Cognifiz",
+      "academicYear": "2025-26",
+      "rolesOffered": "1 offer(s)",
+      "packageLpa": null,
+      "sourceUrl": "Dr. K.V. Subba Reddy Institute of Technology Placement Report.pdf",
+      "verificationStatus": "Verified"
+    }
+  ]
+}

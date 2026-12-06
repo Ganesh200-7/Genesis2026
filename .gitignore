@@ -1,0 +1,21 @@
+# Dependencies and generated output
+node_modules/
+.next/
+dist/
+build/
+coverage/
+*.tsbuildinfo
+
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+**/.env
+**/.env.*
+!**/.env.example
+
+# Local databases and imported documents
+*.db
+*.sqlite
+*.sqlite3
+*.pdf

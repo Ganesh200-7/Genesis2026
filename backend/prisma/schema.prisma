@@ -1,0 +1,336 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+model User {
+  id             Int      @id @default(autoincrement())
+  email          String   @unique
+  fullName       String
+  hashedPassword String
+  role           String   @default("analyst")
+  isActive       Boolean  @default(true)
+  createdAt      DateTime @default(now())
+  updatedAt      DateTime @updatedAt
+
+  @@map("users")
+}
+
+model College {
+  id                   Int       @id @default(autoincrement())
+  name                 String
+  collegeCode          String?
+  collegeType          String    @default("Private Engineering")
+  affiliation          String?
+  website              String?
+  city                 String    @default("Kurnool")
+  district             String    @default("Kurnool")
+  state                String    @default("Andhra Pradesh")
+  address              String?
+  totalStudentStrength Int?
+  studentStrengthEstimate String?
+  sourceUrl            String?
+  retrievedAt          DateTime?
+  lastVerifiedDate     DateTime?
+  verificationStatus   String    @default("Unverified")
+  isDemo               Boolean   @default(false)
+  notes                String?
+  createdAt            DateTime  @default(now())
+  updatedAt            DateTime  @updatedAt
+
+  departments      CollegeDepartment[]
+  contacts         CollegeContact[]
+  placementMetrics PlacementMetric[]
+  recruiters       Recruiter[]
+  dataSources      DataSource[]
+  opportunities    Opportunity[]
+  recommendations  TrainingRecommendation[]
+  proposals        Proposal[]
+  outreachMessages OutreachMessage[]
+  crmRecords       CRMRecord[]
+  followUpTasks    FollowUpTask[]
+
+  @@map("colleges")
+}
+
+model CollegeDepartment {
+  id                 Int       @id @default(autoincrement())
+  collegeId          Int
+  departmentName     String
+  intakeOrStrength   Int?
+  sourceUrl          String?
+  retrievedAt        DateTime?
+  verificationStatus String    @default("Unverified")
+  createdAt          DateTime  @default(now())
+  updatedAt          DateTime  @updatedAt
+
+  college College @relation(fields: [collegeId], references: [id], onDelete: Cascade)
+
+  @@map("college_departments")
+}
+
+model CollegeContact {
+  id                 Int       @id @default(autoincrement())
+  collegeId          Int
+  contactType        String    @default("Placement Officer") // Placement Officer | Principal | General Office
+  contactName        String?
+  email              String?
+  alternateEmail     String?
+  phone              String?
+  alternatePhone     String?
+  officePhone        String?
+  sourceUrl          String?
+  retrievedAt        DateTime?
+  verificationStatus String    @default("Verified")
+  createdAt          DateTime  @default(now())
+  updatedAt          DateTime  @updatedAt
+
+  college College @relation(fields: [collegeId], references: [id], onDelete: Cascade)
+
+  @@map("college_contacts")
+}
+
+model PlacementMetric {
+  id                  Int       @id @default(autoincrement())
+  collegeId           Int
+  academicYear        String
+  departmentName      String    @default("Overall")
+  eligibleStudents    Int?
+  placedStudents      Int?
+  placementPercentage Float?
+  averagePackageLpa   Float?
+  highestPackageLpa   Float?
+  documentedSkillGaps String?
+  sourceUrl           String?
+  retrievedAt         DateTime?
+  verificationStatus  String    @default("Unverified")
+  isDemo              Boolean   @default(false)
+  createdAt           DateTime  @default(now())
+  updatedAt           DateTime  @updatedAt
+
+  college College @relation(fields: [collegeId], references: [id], onDelete: Cascade)
+
+  @@map("placement_metrics")
+}
+
+model Recruiter {
+  id                 Int       @id @default(autoincrement())
+  collegeId          Int
+  companyName        String
+  academicYear       String?
+  rolesOffered       String?
+  packageLpa         Float?
+  sourceUrl          String?
+  retrievedAt        DateTime?
+  verificationStatus String    @default("Unverified")
+  createdAt          DateTime  @default(now())
+  updatedAt          DateTime  @updatedAt
+
+  college College @relation(fields: [collegeId], references: [id], onDelete: Cascade)
+
+  @@map("recruiters")
+}
+
+model DataSource {
+  id                 Int      @id @default(autoincrement())
+  collegeId          Int
+  fieldName          String
+  fieldValue         String?
+  sourceName         String
+  sourceUrl          String
+  retrievedAt        DateTime @default(now())
+  verificationStatus String   @default("Verified")
+  createdAt          DateTime @default(now())
+  updatedAt          DateTime @updatedAt
+
+  college College @relation(fields: [collegeId], references: [id], onDelete: Cascade)
+
+  @@map("data_sources")
+}
+
+model Opportunity {
+  id               Int      @id @default(autoincrement())
+  collegeId        Int
+  overallScore     Float?
+  category         String
+  completenessPct  Float    @default(0)
+  isProvisional    Boolean  @default(true)
+  weightsUsed      String   // JSON string
+  explanation      String?
+  missingDataNotes String?
+  createdAt        DateTime @default(now())
+  updatedAt        DateTime @updatedAt
+
+  college College             @relation(fields: [collegeId], references: [id], onDelete: Cascade)
+  factors OpportunityFactor[]
+
+  @@map("opportunities")
+}
+
+model OpportunityFactor {
+  id                   Int      @id @default(autoincrement())
+  opportunityId        Int
+  factorName           String
+  rawScore             Float?
+  weight               Float
+  weightedContribution Float?
+  dataAvailable        Boolean  @default(false)
+  supportingData       String?
+  explanation          String?
+  createdAt            DateTime @default(now())
+  updatedAt            DateTime @updatedAt
+
+  opportunity Opportunity @relation(fields: [opportunityId], references: [id], onDelete: Cascade)
+
+  @@map("opportunity_factors")
+}
+
+model TrainingProgram {
+  id              Int      @id @default(autoincrement())
+  name            String   @unique
+  category        String
+  defaultDuration String
+  deliveryMode    String   @default("Hybrid (On-Campus + Lab)")
+  description     String
+  targetBranches  String   @default("CSE, IT, ECE")
+  createdAt       DateTime @default(now())
+  updatedAt       DateTime @updatedAt
+
+  @@map("training_programs")
+}
+
+model TrainingRecommendation {
+  id                 Int      @id @default(autoincrement())
+  collegeId          Int
+  programId          Int?
+  programName        String
+  targetDepartment   String
+  targetStudentGroup String
+  suggestedDuration  String
+  deliveryMode       String
+  identifiedNeed     String
+  reason             String
+  expectedOutcomes   String
+  evidenceStatus     String   @default("Evidence-Based")
+  isEdited           Boolean  @default(false)
+  createdAt          DateTime @default(now())
+  updatedAt          DateTime @updatedAt
+
+  college College @relation(fields: [collegeId], references: [id], onDelete: Cascade)
+
+  @@map("training_recommendations")
+}
+
+model Proposal {
+  id                    Int      @id @default(autoincrement())
+  collegeId             Int
+  version               Int      @default(1)
+  title                 String
+  collegeIntroduction   String
+  placementOverview     String
+  trainingRequirements  String
+  recommendedPrograms   String
+  trainingObjectives    String
+  courseDuration        String
+  deliveryMethod        String
+  expectedOutcomes      String
+  proposedSchedule      String
+  commercialAssumptions String
+  nextSteps             String
+  status                String   @default("Draft")
+  generatedBy           String   @default("demo-fallback")
+  createdAt             DateTime @default(now())
+  updatedAt             DateTime @updatedAt
+
+  college          College           @relation(fields: [collegeId], references: [id], onDelete: Cascade)
+  outreachMessages OutreachMessage[]
+
+  @@map("proposals")
+}
+
+model OutreachMessage {
+  id                  Int       @id @default(autoincrement())
+  collegeId           Int
+  proposalId          Int?
+  channel             String
+  subject             String?
+  body                String
+  approvalStatus      String    @default("Pending Approval")
+  approvedBy          String?
+  approvedAt          DateTime?
+  rejectionReason     String?
+  externalSendEnabled Boolean   @default(false)
+  createdAt           DateTime  @default(now())
+  updatedAt           DateTime  @updatedAt
+
+  college  College   @relation(fields: [collegeId], references: [id], onDelete: Cascade)
+  proposal Proposal? @relation(fields: [proposalId], references: [id], onDelete: SetNull)
+
+  @@map("outreach_messages")
+}
+
+model CRMRecord {
+  id                  Int       @id @default(autoincrement())
+  collegeId           Int
+  stage               String    @default("New Prospect")
+  assignedOwner       String    @default("Partnership Team")
+  lastInteractionDate DateTime?
+  nextFollowUpDate    DateTime?
+  notes               String?
+  interactionHistory  String    @default("[]") // JSON string
+  outcome             String?
+  createdAt           DateTime  @default(now())
+  updatedAt           DateTime  @updatedAt
+
+  college College @relation(fields: [collegeId], references: [id], onDelete: Cascade)
+
+  @@map("crm_records")
+}
+
+model FollowUpTask {
+  id         Int      @id @default(autoincrement())
+  collegeId  Int
+  title      String
+  dueDate    DateTime
+  assignedTo String   @default("Partnership Team")
+  status     String   @default("Pending")
+  notes      String?
+  createdAt  DateTime @default(now())
+  updatedAt  DateTime @updatedAt
+
+  college College @relation(fields: [collegeId], references: [id], onDelete: Cascade)
+
+  @@map("follow_up_tasks")
+}
+
+model ActivityLog {
+  id            Int      @id @default(autoincrement())
+  userEmail     String?
+  action        String
+  entityType    String
+  entityId      String?
+  summary       String
+  previousState String?  // JSON string
+  newState      String?  // JSON string
+  createdAt     DateTime @default(now())
+
+  @@map("activity_logs")
+}
+
+model Approval {
+  id            Int       @id @default(autoincrement())
+  entityType    String
+  entityId      Int
+  status        String    @default("Pending")
+  reviewerEmail String?
+  reviewedAt    DateTime?
+  comments      String?
+  createdAt     DateTime  @default(now())
+  updatedAt     DateTime  @updatedAt
+
+  @@map("approvals")
+}

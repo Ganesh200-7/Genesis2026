@@ -353,7 +353,7 @@ export async function seedDatabase(): Promise<void> {
   }
 }
 
-if (require.main === module) {
+if (!process.env.VERCEL && typeof require !== "undefined" && require.main === module) {
   seedDatabase()
     .then(() => {
       console.log("Database seeded successfully.");

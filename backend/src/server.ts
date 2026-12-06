@@ -48,9 +48,14 @@ let dbInitPromise: Promise<void> | null = null;
 
 function resolveInitSqlPath(): string | null {
   const candidates = [
-    path.resolve(__dirname, "../../prisma/init.sql"),
-    path.resolve(__dirname, "../../../prisma/init.sql"),
+    ...(typeof __dirname !== "undefined"
+      ? [
+          path.resolve(__dirname, "../../prisma/init.sql"),
+          path.resolve(__dirname, "../../../prisma/init.sql"),
+        ]
+      : []),
     path.resolve(process.cwd(), "prisma/init.sql"),
+    path.resolve(process.cwd(), "backend/prisma/init.sql"),
   ];
   return candidates.find((p) => fs.existsSync(p)) ?? null;
 }
@@ -128,7 +133,7 @@ async function start() {
   });
 }
 
-if (require.main === module) {
+if (!process.env.VERCEL && typeof require !== "undefined" && require.main === module) {
   start().catch((err) => {
     console.error("Failed to start server:", err);
     process.exit(1);
